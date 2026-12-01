@@ -24,6 +24,14 @@ For this homework, you will complete three tasks:
 ## Task 1
 For this part of the assignment, you will gather inputs for each part of speech needed in the text. You will program this within the `get_input` function. To do this, you will do the following steps:
 
-1. Create a list containing all of the parts of speech needed (NOTE: Within the MadLib, there are two <place> inputs needed, so differentiation them!).
+1. Create a list containing all of the parts of speech needed (NOTE: Within the MadLib, there are two *[place]* inputs needed, so differentiation them, and the *[person's name]* only needs to listed once).
 2. Create a loop that gets the input for each part of speech, storing the words in a dictionary. The inputs will be stored as defintions for each parts of speech.
 3. Return the dictionary.
+
+## Task 2
+For this part of the assignment, you will be printing the Mad Lib with the users input. You will program this within the `print_passage` function. To do this, you will do the following steps:
+
+1. Print "This is your Mad Lib, enjoy!"
+2. Print 18 `*`
+3. Print the Mad Lib, maintaining all enters, tabs, quotation marks, and other formatting. The easiest way to do this is with an f-string.
+4. Print 18 `*`
