@@ -3,8 +3,25 @@
 ## Objective
 This homework will test how you manipulate and format strings to produce a specific output from user input. To do this, you will create a MadLib where the user can input words and see them printed within a passage. 
 
+The Mad Lib you will be using is as follows:
+
+```
+  <Person’s name> needed to do their computer science homework soon, time was <verb ending in -ing> out! They walked over to the <place> to try and concentrate, but when they got there, they saw two <plural animals> fighting like <celebrity> at a <another place>. 
+  “<exclamation>,” they yelled, “What a <adjective> sight!” 
+  But luckily, the sight filled <same person’s name> with so much <emotion>, that the homework got done in <number> hours!
+```
+
+## Tasks
+
 For this homework, you will complete three tasks:
 
 1. Make the `get_input` function collect multiple user inputs and store them.
 2. Make the  `print_passage` function correctly print out the MadLib with user inputs imbedded.
 3. Make the `ending_prompt` function ask the user if they want to repeat, and then either repeat or print a formatted goodbye message.
+
+## Task 1
+For this part of the assignment, you will gather inputs for each part of speech needed in the text. You will program this within the `get_input` function. To do this, you will do the following steps:
+
+1. Create a list containing all of the parts of speech needed (NOTE: Within the MadLib, there are two <place> inputs needed, so differentiation them!).
+2. Create a loop that gets the input for each part of speech, storing the words in a dictionary. The inputs will be stored as defintions for each parts of speech.
+3. Return the dictionary.
