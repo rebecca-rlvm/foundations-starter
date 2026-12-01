@@ -33,5 +33,12 @@ For this part of the assignment, you will be printing the Mad Lib with the users
 
 1. Print "This is your Mad Lib, enjoy!"
 2. Print 18 `*`
-3. Print the Mad Lib, maintaining all enters, tabs, quotation marks, and other formatting. The easiest way to do this is with an f-string.
+3. Print the Mad Lib, maintaining all enters, tabs, and quotation marks, and using uppercase for the person's name and title case for the celebrity name. The easiest way to do this is with an f-string.
 4. Print 18 `*`
+
+## Task 3
+For this part of the assignment, you will be asking the user if they want to play again. If they say yes, the whole code will loop, if they say no, you will print a fun goodbye message. You will program this within the `ending_prompt` function. To do this, you will do the following steps:
+
+1. Get user input from asking "I hope it was funny! Do you wish to try again? (Y/n)"
+2. If the user inputs "Y" loop the first two tasks.
+3. If the user inputs "n", print "Goodbye! I hope you have a *[adjective]* day and find someone who likes *[celebrity]* as much as you!" using the user's previous inputs. Then, exit the code.
