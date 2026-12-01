@@ -6,9 +6,9 @@ This homework will test how you manipulate and format strings to produce a speci
 The Mad Lib you will be using is as follows:
 
 
-   <Person’s name> needed to do their computer science homework soon, time was <verb ending in -ing> out! They walked over to the <place> to try and concentrate, but when they got there, they saw two <plural animals> fighting like <celebrity> at a <another place>. 
-   “<exclamation>,” they yelled, “What a <adjective> sight!” 
-   But luckily, the sight filled <same person’s name> with so much <emotion>, that the homework got done in <number> hours!
+&emsp;<Person’s name> needed to do their computer science homework soon, time was <verb ending in -ing> out! They walked over to the <place> to try and concentrate, but when they got there, they saw two <plural animals> fighting like <celebrity> at a <another place>. 
+&emsp;“<exclamation>,” they yelled, “What a <adjective> sight!” 
+&emsp;But luckily, the sight filled <same person’s name> with so much <emotion>, that the homework got done in <number> hours!
 
 
 ## Tasks
