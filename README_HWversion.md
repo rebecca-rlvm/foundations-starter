@@ -6,7 +6,7 @@ This homework will test how you manipulate and format strings to produce a speci
 The Mad Lib you will be using is as follows:
 
 ______________________________________________________________________________________________________________________________
-  &emsp;*[Person’s name]* needed to do their computer science homework soon, time was *[verb ending in -ing]* out! They walked over to the *[place]* to try and concentrate, but when they got there, they saw two *[plural animals]* fighting like *[celebrity]* at a *[another place]*. 
+  &emsp;*[Name]* needed to do their computer science homework soon, time was *[verb ending in -ing]* out! They walked over to the *[place]* to try and concentrate, but when they got there, they saw two *[plural animals]* fighting like *[celebrity]* at a *[new place]*. 
   
   &emsp;“*[exclamation}*,” they yelled, “What a *[adjective]* sight!” 
   
@@ -25,8 +25,7 @@ For this homework, you will complete three tasks:
 For this part of the assignment, you will gather inputs for each part of speech needed in the text. You will program this within the `get_input` function. To do this, you will do the following steps:
 
 1. Create a list containing all of the parts of speech needed (NOTE: Within the MadLib, there are two *[place]* inputs needed, so differentiation them, and the *[person's name]* only needs to listed once).
-2. Create a loop that gets the input for each part of speech, storing the words in a dictionary. The inputs will be stored as defintions for each parts of speech.
-3. Return the dictionary.
+2. Create a loop that gets the input for each part of speech, storing the words in a global dictionary. The inputs will be stored as definitions for each parts of speech.
 
 ## Task 2
 For this part of the assignment, you will be printing the Mad Lib with the users input. You will program this within the `print_passage` function. To do this, you will do the following steps:
