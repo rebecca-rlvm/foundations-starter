@@ -8,7 +8,7 @@ The Mad Lib you will be using is as follows:
 ______________________________________________________________________________________________________________________________
   &emsp;*[Name]* needed to do their computer science homework soon, time was *[verb ending in -ing]* out! They walked over to the *[place]* to try and concentrate, but when they got there, they saw two *[plural animals]* fighting like *[celebrity]* at a *[new place]*. 
   
-  &emsp;“*[exclamation]*,” they yelled, “What a *[adjective]* sight!” 
+  &emsp;"*[exclamation]*," they yelled, "What a *[adjective]* sight!"
   
   &emsp;But luckily, the sight filled *[same person’s name]* with so much *[emotion]*, that the homework got done in *[number]* hours!
 ______________________________________________________________________________________________________________________________
