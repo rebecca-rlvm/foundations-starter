@@ -31,9 +31,9 @@ For this part of the assignment, you will gather inputs for each part of speech 
 For this part of the assignment, you will be printing the Mad Lib with the users input. You will program this within the `print_passage` function. To do this, you will do the following steps:
 
 1. Print "This is your Mad Lib, enjoy!"
-2. Print 18 `*`
+2. Print 110 `*`
 3. Print the Mad Lib, maintaining all enters, tabs, and quotation marks, and using uppercase for the person's name and title case for the celebrity name. The easiest way to do this is with an f-string.
-4. Print 18 `*`
+4. Print 110 `*`
 
 ## Task 3
 For this part of the assignment, you will be asking the user if they want to play again. If they say yes, the whole code will loop, if they say no, you will print a fun goodbye message. You will program this within the `ending_prompt` function. To do this, you will do the following steps:
