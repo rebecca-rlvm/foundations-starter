@@ -21,13 +21,13 @@ For this homework, you will complete three tasks:
 2. Make the  `print_passage` function correctly print out the MadLib with user inputs imbedded.
 3. Make the `ending_prompt` function ask the user if they want to repeat, and then either repeat or print a formatted goodbye message.
 
-## Task 1
+### Task 1
 For this part of the assignment, you will gather inputs for each part of speech needed in the text. You will program this within the `get_input` function. To do this, you will do the following steps:
 
 1. Create a list containing all of the parts of speech needed (NOTE: Within the MadLib, there are two *[place]* inputs needed, so differentiation them, and the *[person's name]* only needs to listed once).
 2. Create a loop that gets the input for each part of speech, storing the words in a global dictionary. The inputs will be stored as definitions for each parts of speech.
 
-## Task 2
+### Task 2
 For this part of the assignment, you will be printing the Mad Lib with the users input. You will program this within the `print_passage` function. To do this, you will do the following steps:
 
 1. Print "This is your Mad Lib, enjoy!"
@@ -39,7 +39,7 @@ For this part of the assignment, you will be printing the Mad Lib with the users
     - it uses lowercase for every other word except *[place]* and *[new place]* which will stay unformated, as those may need to be capitalized, but may not
 5. Print 110 `*`
 
-## Task 3
+### Task 3
 For this part of the assignment, you will be asking the user if they want to play again. If they say yes, the whole code will loop, if they say no, you will print a fun goodbye message. You will program this within the `ending_prompt` function. To do this, you will do the following steps:
 
 1. Get user input from asking "I hope it was funny! Do you wish to try again? (Y/n)"
