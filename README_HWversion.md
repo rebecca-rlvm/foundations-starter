@@ -32,7 +32,7 @@ For this part of the assignment, you will be printing the Mad Lib with the users
 
 1. Print "This is your Mad Lib, enjoy!"
 2. Print 110 `*`
-3. Print the Mad Lib, maintaining all enters, tabs, and quotation marks, and using uppercase for the person's name and title case for the celebrity name. The easiest way to do this is with an f-string.
+3. Print the Mad Lib, maintaining all enters, tabs, and quotation marks;  using title case for the person's and celebrity's name; capitalizing the exclamation; and using lowercase for every other word. The easiest way to do this is with an f-string.
 4. Print 110 `*`
 
 ## Task 3
