@@ -48,6 +48,6 @@ For this part of the assignment, you will be asking the user if they want to pla
 
 ## Learning Outcomes
 Once students complete this assignment, they should feel comfortable:
-1. Use a dictionary to store strings by associating them with other strings.
-2. Correctly format strings, even when using enters, tabs, or symbols like ".
-3. Use extra formatting tricks like title case and multiplying symbols.
+1. Using a dictionary to store strings by associating them with other strings.
+2. Correctly formatting strings, even when using enters, tabs, or symbols like ".
+3. Using extra formatting tricks like title case and multiplying characters.
