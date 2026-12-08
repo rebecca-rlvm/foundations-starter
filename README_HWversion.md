@@ -36,7 +36,7 @@ For this part of the assignment, you will be printing the Mad Lib with the users
     - you mainted all enters, tabs, and quotation marks
     - it prints title case for the person's and celebrity's name
     - it capitalizes the exclamation, as the phrase will start a sentence
-    - it uses lowercase for every other word except the places which will stay unformated, as those may need to be capitalize, but may not
+    - it uses lowercase for every other word except *[place]* and *[new place]* which will stay unformated, as those may need to be capitalized, but may not
 5. Print 110 `*`
 
 ## Task 3
