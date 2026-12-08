@@ -14,9 +14,9 @@ def print_passage():
 # Delete "pass" and type your code below 
     print("This is your Mad Lib, enjoy!")
     print(110*"*")
-    print(f"\t{dictn["name"]} needed to do their computer science homework soon, time was {dictn["verb ending in -ing"]} out! They walked over to the {dictn["place"]} to try and concentrate, but when they got there, they saw two {dictn["plural animals"]} fighting like {dictn["celebrity"]} at a {dictn["new place"]}.")
-    print(f"\t\"{dictn["exclamation"]},\" they yelled, \"What a {dictn["adjective"]} sight!\"")
-    print(f"\tBut luckily, the sight filled  with so much {dictn["name"]}, that the homework got done in {dictn["number"]} hours!")
+    print(f"\t{dictn["name"].title()} needed to do their computer science homework soon, time was {dictn["verb ending in -ing"].lower()} out! They walked over to the {dictn["place"]} to try and concentrate, but when they got there, they saw two {dictn["plural animals"].lower()} fighting like {dictn["celebrity"].title()} at a {dictn["new place"]}.")
+    print(f"\t\"{dictn["exclamation"].capitalize()},\" they yelled, \"What a {dictn["adjective"].lower()} sight!\"")
+    print(f"\tBut luckily, the sight filled {dictn["name"].title()} with so much {dictn["emotion"].lower()}, that the homework got done in {dictn["number"].lower()} hours!")
     print(110*"*")
 
 def ending_prompt():
