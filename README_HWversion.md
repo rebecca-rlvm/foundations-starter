@@ -44,7 +44,7 @@ For this part of the assignment, you will be asking the user if they want to pla
 
 1. Get user input from asking "I hope it was funny! Do you wish to try again? (Y/n)"
 2. If the user inputs "Y" loop the first two tasks.
-3. If the user inputs "n", print "Goodbye! I hope you have a *[adjective]* day and find someone who likes *[celebrity]* as much as you!" using the user's previous inputs. Then, exit the code.
+3. If the user inputs "n", print "Goodbye! I hope you have a *[adjective]* day and find someone who likes *[celebrity]* as much as you!" using the user's previous inputs, and lowercase for the adjective and title case for the celebrity. Then, exit the code.
 
 ## Learning Outcomes
 Once students complete this assignment, they should feel comfortable:
