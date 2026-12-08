@@ -41,3 +41,9 @@ For this part of the assignment, you will be asking the user if they want to pla
 1. Get user input from asking "I hope it was funny! Do you wish to try again? (Y/n)"
 2. If the user inputs "Y" loop the first two tasks.
 3. If the user inputs "n", print "Goodbye! I hope you have a *[adjective]* day and find someone who likes *[celebrity]* as much as you!" using the user's previous inputs. Then, exit the code.
+
+## Learning Outcomes
+Once students complete this assignment, they should feel comfortable:
+1. Use a dictionary to store strings by associating them with other strings.
+2. Correctly format strings, even when using enters, tabs, or symbols like ".
+3. Use extra formatting tricks like title case and multiplying symbols.
