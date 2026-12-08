@@ -28,7 +28,7 @@ def ending_prompt():
         print_passage()
         ending_prompt()
     if x == "n":
-        print(f"Goodbye! I hope you have a {dictn["adjective"]} day and find someone who likes {dictn["celebrity"]} as much as you!")
+        print(f"Goodbye! I hope you have a {dictn["adjective"].lower()} day and find someone who likes {dictn["celebrity"].title()} as much as you!")
         exit
 
 # Do not edit below this comment
