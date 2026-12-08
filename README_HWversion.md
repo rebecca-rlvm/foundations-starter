@@ -32,8 +32,12 @@ For this part of the assignment, you will be printing the Mad Lib with the users
 
 1. Print "This is your Mad Lib, enjoy!"
 2. Print 110 `*`
-3. Print the Mad Lib, maintaining all enters, tabs, and quotation marks;  using title case for the person's and celebrity's name; capitalizing the exclamation; and using lowercase for every other word. The easiest way to do this is with an f-string.
-4. Print 110 `*`
+3. Print the Mad Lib using an f-string ensuring the following:
+   [] you mainted all enters, tabs, and quotation marks
+   [] it prints title case for the person's and celebrity's name
+   [] it capitalizes the exclamation, as the phrase will start a sentence
+   [] it uses lowercase for every other word except the places, as those may need to be capitalized (but may not)
+5. Print 110 `*`
 
 ## Task 3
 For this part of the assignment, you will be asking the user if they want to play again. If they say yes, the whole code will loop, if they say no, you will print a fun goodbye message. You will program this within the `ending_prompt` function. To do this, you will do the following steps:
