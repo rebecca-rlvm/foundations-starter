@@ -23,7 +23,7 @@ This activity should be done individually or in small groups.
 The correct way for a student to complete this activity is:
 1. Replace the strings with integers
 2. Sort the strings using the list.sort() function
-3. Insert the missing numbers using insert for all but 13-15, in which extend or append can be used. Note that students can use a loop to accomplish this as well.
+3. Insert the missing numbers using insert for all but 13-15, in which extend or append could also be used. Note that students can use a loop to accomplish this as well.
 
 The instructor should follow the following steps to lead the activity:
 
