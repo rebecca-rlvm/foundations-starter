@@ -46,27 +46,6 @@ For this part of the assignment, you will be asking the user if they want to pla
 2. If the user inputs "Y" loop the first two tasks.
 3. If the user inputs "n", print "Goodbye! I hope you have a *[adjective]* day and find someone who likes *[celebrity]* as much as you!" using the user's previous inputs. Make sure it prints lowercase for the adjective and title case for the celebrity. Then, exit the code.
 
-### Example Printout
-```
-Give me a name: Eliza
-Give me a verb ending in -ing: jogging
-Give me a place: casino
-Give me a plural animals: chickens
-Give me a celebrity: Andy Samberg
-Give me a new place: grocery store
-Give me a exclamation: Wowzers!
-Give me a adjective: goofy
-Give me a emotion: restlessness
-Give me a number: 29
-This is your Mad Lib, enjoy!
-**************************************************************************************************************
-	Eliza needed to do their computer science homework soon, time was jogging out! They walked over to the casino to try and concentrate, but when they got there, they saw two chickens fighting like Andy Samberg at a grocery store.
-	"Wowzers!," they yelled, "What a goofy sight!"
-	But luckily, the sight filled Eliza with so much restlessness, that the homework got done in 29 hours!
-**************************************************************************************************************
-I hope it was funny! Do you wish to try again? (Y/n)n
-Goodbye! I hope you have a goofy day and find someone who likes Andy Samberg as much as you!
-```
 ## Learning Outcomes
 Once students complete this assignment, they should feel comfortable:
 1. Using a dictionary to store strings by associating them with other strings.
