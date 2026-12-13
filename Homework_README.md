@@ -47,7 +47,7 @@ For this part of the assignment, you will be asking the user if they want to pla
 3. If the user inputs "n", print "Goodbye! I hope you have a *[adjective]* day and find someone who likes *[celebrity]* as much as you!" using the user's previous inputs. Make sure it prints lowercase for the adjective and title case for the celebrity. Then, exit the code.
 
 ### Example Printout
-
+```
 Give me a name: Eliza
 Give me a verb ending in -ing: jogging
 Give me a place: casino
@@ -66,7 +66,7 @@ This is your Mad Lib, enjoy!
 **************************************************************************************************************
 I hope it was funny! Do you wish to try again? (Y/n)n
 Goodbye! I hope you have a goofy day and find someone who likes Andy Samberg as much as you!
-
+```
 ## Learning Outcomes
 Once students complete this assignment, they should feel comfortable:
 1. Using a dictionary to store strings by associating them with other strings.
