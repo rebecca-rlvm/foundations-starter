@@ -1,4 +1,4 @@
-## Activity - Student Materials
+## Activity (Student Materials)
 For this activity you will modify the following list so that it lists every number 1 through 15.
 
 List: 
