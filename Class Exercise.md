@@ -5,7 +5,7 @@ List:
 `[“seven”, 12, 3, 4, “1”, 11, 6]`
 
 Task - Write a code that will:
-1. Put the list in ascending order using the sort function, but you are only allowed to modify individual elements (you CANNOT clear the whole list and retype all the numbers).
+1. Put the list in ascending order using the sort function. You are only allowed to modify individual elements if needed (you CANNOT clear the whole list and retype all the numbers).
 2. Add the missing numbers in the correct spots so that the list contains every number 1-15, without removing any numbers or using the sort function again.
 
 ## Learning Goals
