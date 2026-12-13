@@ -1,16 +1,16 @@
 
 def get_input():
-""" This function will retrieve the input for each part of the MadLib, and store them in a dictionary. """
+""" Add docstring here """
 # Delete "pass" and type your code below 
     pass
     
 def print_passage():
-""" This function will use the definitions in the dictionary to printout the full passage. """
+""" Add docstring here  """
 # Delete "pass" and type your code below 
     pass
 
 def ending_prompt():
-""" This function will print out the ending prompt, asking the user if they want to choose words again. """
+""" Add docstring here  """
 # Delete "pass" and type your code below 
     pass
 
